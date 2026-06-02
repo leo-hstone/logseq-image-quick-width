@@ -1,0 +1,20 @@
+{
+  "name": "logseq-image-quick-width",
+  "version": "0.1.0",
+  "main": "dist/index.html",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js && cp index.html dist/index.html",
+    "dev": "esbuild src/index.ts --bundle --outfile=dist/index.js --watch"
+  },
+  "devDependencies": {
+    "@logseq/libs": "latest",
+    "esbuild": "latest",
+    "typescript": "latest"
+  },
+  "logseq": {
+    "id": "logseq-image-quick-width",
+    "title": "Image Quick Width",
+    "icon": "icon.svg",
+    "unsupportedGraphType": "db"
+  }
+}
