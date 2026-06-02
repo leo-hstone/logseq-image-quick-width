@@ -6,7 +6,7 @@ A [Logseq](https://logseq.com) plugin for quickly resizing images.
 
 **Right-click any block containing an image** to set its width to one of three configurable values (default: 400 / 600 / 800 px). The `{:width NNN}` attribute is written inline immediately after the image markdown, preserving surrounding text and newlines.
 
-**Command palette: "Image Quick Width: Remove all height attributes"** — scans all pages and strips `:height` from image attribute blocks, leaving only `:width`. Useful after drag-resizing images in Logseq, which adds both `:width` and `:height`.
+**Command palette: "Image Quick Width: Remove height attributes on current page"** — scans the currently open page and strips `:height` from image attribute blocks, leaving only `:width`. Useful after drag-resizing images in Logseq, which adds both `:width` and `:height`.
 
 ## Installation
 

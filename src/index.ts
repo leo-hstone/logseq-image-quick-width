@@ -86,16 +86,16 @@ async function processBlocks(
   }
 }
 
-async function cleanupAllImages(): Promise<void> {
-  const pages = await logseq.Editor.getAllPages();
-  if (!pages) return;
+async function cleanupCurrentPage(): Promise<void> {
+  const page = await logseq.Editor.getCurrentPage();
+  if (!page) {
+    logseq.App.showMsg("Image Quick Width: no page open", "warning");
+    return;
+  }
 
   const counter = { value: 0 };
-  for (const page of pages) {
-    const blocks = await logseq.Editor.getPageBlocksTree(page.name);
-    if (!blocks) continue;
-    await processBlocks(blocks, counter);
-  }
+  const blocks = await logseq.Editor.getPageBlocksTree(page.name);
+  if (blocks) await processBlocks(blocks, counter);
   logseq.App.showMsg(
     `Image Quick Width: cleaned ${counter.value} block(s)`,
     "success"
@@ -196,10 +196,10 @@ async function main() {
   logseq.App.registerCommandPalette(
     {
       key: "cleanup-image-heights",
-      label: "Image Quick Width: Remove all height attributes",
+      label: "Image Quick Width: Remove height attributes on current page",
     },
     async () => {
-      await cleanupAllImages();
+      await cleanupCurrentPage();
     }
   );
 
