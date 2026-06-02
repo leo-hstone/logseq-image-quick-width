@@ -4,7 +4,13 @@ A [Logseq](https://logseq.com) plugin for quickly resizing images.
 
 ## Features
 
-**Right-click any block containing an image** to set its width to one of three configurable values (default: 400 / 600 / 800 px). The `{:width NNN}` attribute is written inline immediately after the image markdown, preserving surrounding text and newlines.
+**Hover over any image** to reveal three width buttons in the bottom-left corner. Click a button to instantly set `{:width NNN}` on that image block.
+
+![Hover buttons screenshot](screenshot.png)
+
+The `{:width NNN}` attribute is written inline immediately after the image markdown, preserving surrounding text and newlines.
+
+**Context menu backup** — right-clicking any block also exposes "Image: Set width NNNpx" items. These work identically to the hover buttons and are useful if the hover overlay is not accessible.
 
 **Command palette: "Image Quick Width: Remove height attributes on current page"** — scans the currently open page and strips `:height` from image attribute blocks, leaving only `:width`. Useful after drag-resizing images in Logseq, which adds both `:width` and `:height`.
 
@@ -22,9 +28,9 @@ Plugin settings (accessible via the plugin card in `t p`):
 
 | Setting | Default | Description |
 |---|---|---|
-| Button 1 width | 400 px | Width applied by the first context menu item |
-| Button 2 width | 600 px | Width applied by the second context menu item |
-| Button 3 width | 800 px | Width applied by the third context menu item |
+| Button 1 width | 400 px | Width applied by the first hover button and context menu item |
+| Button 2 width | 600 px | Width applied by the second hover button and context menu item |
+| Button 3 width | 800 px | Width applied by the third hover button and context menu item |
 
 ## Development
 

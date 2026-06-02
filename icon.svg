@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Background -->
+  <rect width="96" height="96" rx="18" fill="#4A90D9"/>
+
+  <!-- Picture frame (rounded rect, landscape) -->
+  <rect x="14" y="18" width="68" height="46" rx="5" fill="none" stroke="#fff" stroke-width="4"/>
+
+  <!-- Mountain / landscape inside frame -->
+  <polyline points="14,52 32,34 46,46 58,36 82,56" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#frame-clip)"/>
+  <!-- Sun dot -->
+  <circle cx="67" cy="30" r="5" fill="#fff" clip-path="url(#frame-clip)"/>
+
+  <clipPath id="frame-clip">
+    <rect x="14" y="18" width="68" height="46" rx="5"/>
+  </clipPath>
+
+  <!-- Double-headed horizontal arrow below frame -->
+  <!-- Shaft -->
+  <line x1="20" y1="76" x2="76" y2="76" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Left arrowhead -->
+  <polyline points="28,70 20,76 28,82" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Right arrowhead -->
+  <polyline points="68,70 76,76 68,82" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
